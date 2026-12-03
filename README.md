@@ -1,5 +1,5 @@
 
-# AI Agent Development – Learning Notes
+# One Person Company
 
 ## 1. Introduction to AI Agents
 AI agents are systems that use AI to understand user requests and perform tasks. They can make decisions, use tools, and follow workflows. Unlike basic chatbots, agents can interact with external systems to complete tasks.
